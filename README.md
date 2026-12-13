@@ -14,7 +14,7 @@
 <br/>
 
 <div align="center">
-<li>Software Engineer at <a href="https://www.itau.com.br/">Itaú Unibanco</a></li>
+<li>Mid-level Software Engineer at <a href="https://www.itau.com.br/">Itaú Unibanco</a></li>
 <li>Working currently with Java</li>
 <li>Full Stack Web Developer - <a href="https://soulcodeacademy.org/">SoulCode Academy</a></li>
 <li>Graduated in System Analysis and Development (2022.2);</li>
