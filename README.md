@@ -14,11 +14,10 @@
 <br/>
 
 <div align="center">
-<li>Mid-level Software Engineer at <a href="https://www.itau.com.br/">Itaú Unibanco</a></li>
-<li>Working currently with Java</li>
-<li>Full Stack Web Developer - <a href="https://soulcodeacademy.org/">SoulCode Academy</a></li>
-<li>Graduated in System Analysis and Development (2022.2);</li>
-<li>Check all my networks at <a href="https://giselletech.vercel.app">GiselleTech</a></li>
+  Mid-level Software Engineer at <a href="https://www.itau.com.br/">Itaú Unibanco</a><br>
+  Full Stack Web Developer - <a href="https://soulcodeacademy.org/">SoulCode Academy</a><br>
+  Graduated in System Analysis and Development (2022.2);<br>
+  Check all my networks at <a href="https://giselletech.vercel.app">GiselleTech</a>
 </div>
 
 <br/>
@@ -45,13 +44,6 @@
 
 <br/>
 
-## Studying at the moment 👩🏻‍💻
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" height="25">
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" height="25"> 
-
-<br/>
-
 ## Stats 📝
 [![Giselle's GitHub stats](https://github-readme-stats.vercel.app/api?username=giselle-ferreira&show_icons=true&title_color=fff&icon_color=37aaff&text_color=f8f8f2&bg_color=171c24&count_private=true)](https://github.com/giselle-ferreira/github-readme-stats)
 
@@ -67,26 +59,21 @@
 <table border="1">
     <thead>
         <tr>
-            <th>Banner</th>
             <th>Link para o artigo</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td><img src="https://media.dev.to/cdn-cgi/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fvizzkje9p08q6ztjl299.png" height="70"></td>
             <td><a href="https://dev.to/giselletech/funcoes-java-decifrando-o-foreach-5339">Funções Java: Decifrando O forEach()</a></td>
         </tr>
         <tr>
-            <td><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--iDJ3l79p--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/vqnrszyv6rncxymhfbwf.png" height="70"></td>
-            <td><a href="https://dev.to/giselletech/10-plataformas-gratuitas-de-aprendizado-de-programacao-2dki">6 Podcasts Nacionais Para Você Se Atualizar Em Tecnologia</a></td>
+            <td><a href="https://dev.to/giselletech/6-podcasts-nacionais-para-voce-se-atualizar-em-tecnologia-198h">6 Podcasts Nacionais Para Você Se Atualizar Em Tecnologia</a></td>
         </tr>
-         <tr>
-            <td><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--4-RkFh79--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/h2xztq69xp6hm04b8pib.png" height="70"></td>
-            <td><a href="https://dev.to/giselletech/6-podcasts-nacionais-para-voce-se-atualizar-em-tecnologia-198h">10 Plataformas Gratuitas de Aprendizado de Programação</a></td>
+        <tr>
+            <td><a href="https://dev.to/giselletech/10-plataformas-gratuitas-de-aprendizado-de-programacao-2dki">10 Plataformas Gratuitas de Aprendizado de Programação</a></td>
         </tr>
-         <tr>
-            <td><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--My1H8eUJ--/c_imagga_scale,f_auto,fl_progressive,h_420,q_66,w_1000/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/a29osw532wq6ls8dqsrq.gif" height="70"></td>
-            <td><a href="https://dev.to/giselletech/6-ideias-de-projetos-backend-para-seu-portfolio-1o9p">6 Ideias de Projetos Backend Para Seu Portfólio </a></td>
+        <tr>
+            <td><a href="https://dev.to/giselletech/6-ideias-de-projetos-backend-para-seu-portfolio-1o9p">6 Ideias de Projetos Backend Para Seu Portfólio</a></td>
         </tr>
     </tbody>
 </table>
